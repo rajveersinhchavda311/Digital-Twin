@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/uvicorn.log
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/vite.log
+frontend/smoke*.mjs
+frontend/screenshot*.png
+
+# OS
+.DS_Store
+Thumbs.db
